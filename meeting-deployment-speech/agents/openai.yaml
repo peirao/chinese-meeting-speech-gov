@@ -1,0 +1,13 @@
+interface:
+  display_name: 会议讲话稿 · 工作回顾版
+  short_description: 根据已有工作材料起草、审改用来回顾工作进展并提出下一步希望的会议讲话稿
+  default_prompt: 用 $meeting-deployment-speech 根据我提供的材料，起草一篇回顾工作进展并提出下一步希望的会议讲话稿。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
